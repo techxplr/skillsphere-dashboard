@@ -1,0 +1,75 @@
+# ===================================================================
+# General
+# ===================================================================
+
+# Environment variables
+# Never commit secrets!
+.env
+.env.local
+.env.*.local
+
+# Log files
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS-specific and editor files
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+# ===================================================================
+# Frontend (Vite + React)
+# ===================================================================
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Vite-specific cache
+/.vite/
+
+# Test reports
+coverage/
+
+
+# ===================================================================
+# Python Backend (FastAPI)
+# ===================================================================
+
+# Virtual Environment
+# Never commit your virtual environment!
+venv/
+.venv/
+env/
+.env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local database files (good practice to ignore)
+*.db
+*.sqlite
+*.sqlite3
