@@ -5,10 +5,9 @@ gunicorn==22.0.0
 
 # Database (ORM & Drivers)
 SQLAlchemy==2.0.32
-psycopg2-binary==2.9.9  # Required for the synchronous SQLAlchemy setup
-asyncpg==0.29.0         # Optional: for a future asynchronous setup with SQLAlchemy
+psycopg2-binary==2.9.6        
 
 # Configuration & Data Validation
 pydantic==2.9.2
-pydantic-settings==2.3.4 # Required for settings management in config.py
-python-dotenv==1.0.1     # Used by pydantic-settings to load .env files
+pydantic-settings==2.3.4 
+python-dotenv==1.0.1     
