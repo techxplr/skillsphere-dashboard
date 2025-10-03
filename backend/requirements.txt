@@ -5,7 +5,7 @@ gunicorn==22.0.0
 
 # Database (ORM & Drivers)
 SQLAlchemy==2.0.32
-psycopg2-binary==2.9.6        
+psycopg2==2.9.6        
 
 # Configuration & Data Validation
 pydantic==2.9.2
